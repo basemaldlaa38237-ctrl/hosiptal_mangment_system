@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة الموظف | مستشفى طوفان الأقصى</title>
+    <link rel="stylesheet" href="../css/dashboard-staff.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>لوحة تحكم الموظف</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="dashboard-staff.html">لوحة الموظف</a></li>
+                <li><a href="auth.html">تسجيل الخروج</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="tasks">
+            <h2>مهام الموظف</h2>
+            <ul id="tasksList">
+                <li>تسجيل بيانات المرضى الجدد</li>
+                <li>جدولة المواعيد</li>
+                <li>متابعة الملفات الطبية</li>
+            </ul>
+
+            <form id="taskForm">
+                <input type="text" id="newTask" placeholder="أدخل مهمة جديدة" required>
+                <button type="submit">إضافة مهمة</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="../js/staff-dashboard.js"></script>
+</body>
+
+</html>

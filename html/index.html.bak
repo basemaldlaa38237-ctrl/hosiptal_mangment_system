@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرئيسية | مستشفى طوفان الأقصى</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/index.css">
+
+  <!-- أيقونات Font Awesome -->
+  <link rel="stylesheet" href="../css/all.min.css">
+</head>
+
+<body>
+  <!-- الهيدر -->
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <img src="../images/logo.png" alt="شعار المستشفى">
+        <h1>مستشفى طوفان الأقصى</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">الرئيسية</a></li>
+          <li><a href="about.html">عن المستشفى</a></li>
+          <li><a href="services.html">الخدمات</a></li>
+          <li><a href="departments.html">الأقسام</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+          <li><a href="auth.html">تسجيل الدخول</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- مقدمة عن المستشفى -->
+  <section class="intro">
+    <div class="intro-container">
+      <div class="intro-text">
+        <h2>مرحبًا بكم في مستشفى طوفان الأقصى</h2>
+        <p>
+          مستشفانا يقدم لكم أفضل خدمات الرعاية الصحية على أيدي نخبة من الأطباء المتخصصين
+          وبأحدث الأجهزة الطبية. هدفنا هو سلامتكم وراحتكم، ونعمل على مدار الساعة لتقديم
+          أفضل مستوى من العناية الطبية في جميع التخصصات.
+        </p>
+      </div>
+      <div class="intro-image">
+        <img src="../images/hospital_intro.jpg" alt="صورة المستشفى">
+      </div>
+    </div>
+  </section>
+
+  <!-- WOWSlider -->
+  <section class="slider">
+    <div id="wowslider-container1">
+      <!-- هنا أنت تضيف كود WOWSlider اللي يطلعه لك البرنامج -->
+      <!-- مثال فقط: -->
+      <div class="ws_images">
+        <ul>
+          <li><img src="../data1/images/slide1.jpg" alt="slide1" title="خدمات حديثة" /></li>
+          <li><img src="../data1/images/slide2.jpg" alt="slide2" title="رعاية مستمرة" /></li>
+          <li><img src="../data1/images/slide3.jpg" alt="slide3" title="أطباء متخصصون" /></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- مميزات -->
+  <section class="features">
+    <div class="feature">
+      <i class="fas fa-hospital fa-3x"></i>
+      <h3>خدمات طبية شاملة</h3>
+      <p>تشمل جميع التخصصات الطبية لتلبية احتياجاتكم.</p>
+    </div>
+    <div class="feature">
+      <i class="fas fa-user-md fa-3x"></i>
+      <h3>أطباء متخصصون</h3>
+      <p>فريق طبي بخبرات عالية لخدمتكم ورعايتكم.</p>
+    </div>
+    <div class="feature">
+      <i class="fas fa-ambulance fa-3x"></i>
+      <h3>طوارئ 24/7</h3>
+      <p>خدمة إسعاف وطوارئ متوفرة طوال الوقت.</p>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer>
+    <p>&copy; 2025 مستشفى طوفان الأقصى. جميع الحقوق محفوظة.</p>
+  </footer>
+</body>
+</html>

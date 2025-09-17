@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة المريض | مستشفى طوفان الأقصى</title>
+    <link rel="stylesheet" href="../css/dashboard-patient.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>مرحبا بك في لوحة المريض</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="dashboard-patient.html">لوحة التحكم</a></li>
+                <li><a href="auth.html">تسجيل الخروج</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- بيانات المريض الشخصية -->
+        <section class="patient-info">
+            <h2>بياناتك الشخصية</h2>
+            <p>الاسم: أحمد علي</p>
+            <p>البريد الإلكتروني: ahmed@example.com</p>
+            <p>الهاتف: 123456789</p>
+        </section>
+
+        <!-- حجز موعد جديد -->
+        <section class="appointment-section">
+            <h2>حجز موعد جديد</h2>
+            <form id="appointmentForm">
+                <label for="doctor">اختر الطبيب:</label>
+                <select id="doctor" required>
+                    <option value="">اختر الطبيب</option>
+                    <option value="doctor1">د. خالد</option>
+                    <option value="doctor2">د. سارة</option>
+                </select>
+
+                <label for="date">تاريخ الموعد:</label>
+                <input type="date" id="date" required>
+
+                <label for="time">وقت الموعد:</label>
+                <input type="time" id="time" required>
+
+                <button type="submit">حجز الموعد</button>
+            </form>
+        </section>
+
+        <!-- عرض المواعيد الحالية -->
+        <section class="appointments-list">
+            <h2>مواعيدك الحالية</h2>
+            <ul id="appointments"></ul>
+        </section>
+
+    </main>
+
+    <script src="../js/patient-dashboard.js"></script>
+</body>
+
+</html>

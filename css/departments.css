@@ -1,0 +1,76 @@
+/* الخط العام */
+body {
+  font-family: "Cairo", sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* الهيدر */
+.navbar-dark .navbar-brand,
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff;
+  font-weight: bold;
+}
+
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover {
+  border-bottom: 2px solid #fff;
+}
+
+/* المقدمة */
+.intro {
+  text-align: center;
+  padding: 50px 20px;
+  background: #e0f7fa;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* الأقسام */
+.feature-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+}
+
+.feature-card i {
+  color: #005f73;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  margin: 10px 0 5px 0;
+  color: #005f73;
+}
+
+.feature-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  background: #005f73;
+  color: #fff;
+  padding: 15px 0;
+  margin-top: 40px;
+}
